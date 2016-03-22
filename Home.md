@@ -1,5 +1,4 @@
 # Initial Project Statement
-<delete this line> This page will serve as your initial project statement. Remove this line once you start ...
 
 ## Objective
 The main objective of this personal coding project is to create a program that can help computer learners who want to practice and improve their typing skills (speed,accuracy) and review python-terms easily and interestingly. I will be creating a typing game that users type words before the words hit on the ground. Since the purpose of this project is to help computer learners to improve their skills by doing some exercise, I will use both graphics and texts to make game more attractive to users(visualization);therefore they can learn by physical activities.
