@@ -24,7 +24,7 @@ Unlike any other coding programs that I've created, this project is interactive,
 
 ## High-Level Learning & Action Outline
 
-Brainstorm/analyize the problem - 1 week
+Brainstorm/analyze the problem - 1 week
 Design/Create specifications(top down design) - 2 weeks
 Development - 5 Weeks
 Testing & Fixing - 2 Weeks
