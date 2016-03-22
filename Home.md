@@ -10,12 +10,9 @@ Python 2.7
 
 ## Technology
 Indicate what technology you plan to explore/use:
- * hardware 
-   Genetic keyboard, Screen, laptop
- * IDE
-   Pycharm
- * Aspects of Version Control(git/github)
-   Git/Github for tracking my project
+ * Genetic keyboard, Screen, laptop
+ * Pycharm
+ * Git/Github for tracking my project
 
 ## Benefits
 I will be following some materials(mainly the Software Development Process) that I have learned in the class such as program testing, top down designs. Therefore, through this project, I can re-learn and understand materials or even learn new things that I did not learn yet, by applying it to my personal coding project. Moreover, since I use a professional tool such as Github to save and update some changes that I make, it will be helpful for me to understand how professional programmers work on their projects.
